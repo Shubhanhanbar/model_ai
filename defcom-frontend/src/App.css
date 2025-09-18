@@ -1,0 +1,68 @@
+.App {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f7fa;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background-color: #ffffff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  width: 450px;
+  text-align: center;
+}
+
+.title {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.input-box {
+  width: 100%;
+  height: 80px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: none;
+  font-size: 16px;
+}
+
+.send-btn {
+  margin-top: 15px;
+  padding: 12px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #4b6cb7, #182848);
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.send-btn:hover {
+  background: linear-gradient(90deg, #182848, #4b6cb7);
+}
+
+.response-box {
+  margin-top: 25px;
+  background-color: #f0f4f8;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: left;
+  color: #333;
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+}
+
+.response-box h2 {
+  margin-bottom: 10px;
+  color: #4b6cb7;
+}
+
+.response-box p {
+  margin: 5px 0;
+  font-size: 15px;
+}
